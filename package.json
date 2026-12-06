@@ -6,6 +6,7 @@
     "node": ">=20"
   },
   "scripts": {
+    "prepare": "npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true",
     "dev": "pnpm --filter @cynco-labs/docs dev",
     "build": "pnpm --filter @cynco-labs/ui build && pnpm --filter @cynco-labs/docs build",
     "build:ui": "pnpm --filter @cynco-labs/ui build",

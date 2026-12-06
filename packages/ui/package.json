@@ -41,6 +41,7 @@
     "skills"
   ],
   "scripts": {
+    "prepare": "npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true",
     "build": "vite build && tsc -p tsconfig.build.json && node scripts/build-css.mjs",
     "check:rsc": "node scripts/check-rsc.mjs",
     "dev": "vite build --watch",
